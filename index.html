@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Darkhorse Dynam!x Studios – Inspire. Design. Empower.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Darkhorse Dynam!x Studios empowers music educators and programs with original music, drill design, consulting, and burnout coaching.">
+  <style>
+    :root {
+      --bg: #05060a;
+      --bg-alt: #10121a;
+      --card: #181b24;
+      --accent: #ffb347;
+      --accent-soft: rgba(255, 179, 71, 0.1);
+      --text-main: #f5f5f7;
+      --text-muted: #c0c3cf;
+      --border-subtle: #282b34;
+      --danger: #ff6b6b;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 6px;
+      --shadow-soft: 0 18px 42px rgba(0,0,0,0.5);
+      --max-width: 1100px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #111320 0, #05060a 55%, #020308 100%);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      background: linear-gradient(to bottom, rgba(5,6,10,0.96), rgba(5,6,10,0.82));
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+
+    .nav {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.75rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .logo-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 20%, #fff 0, #ffdd99 14%, #ff9100 40%, #3d1b00 100%);
+      box-shadow: 0 0 22px rgba(255,145,0,0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: #1a1005;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 0.05rem;
+    }
+
+    .brand-title {
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+    }
+
+    .brand-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.25rem;
+      align-items: center;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 0.25rem 0;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), #ffe19c);
+      border-radius: 999px;
+      transition: width 0.2s ease-out;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255,179,71,0.5);
+      background: linear-gradient(135deg, rgba(255,179,71,0.18), rgba(255,255,255,0.02));
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+      color: #1a1005;
+      background-color: var(--accent);
+      box-shadow: 0 10px 26px rgba(0,0,0,0.5);
+      cursor: pointer;
+    }
+
+    .nav-cta:hover {
+      filter: brightness(1.03);
+      transform: translateY(-1px);
+    }
+
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 3.5rem;
+    }
+
+    section {
+      margin-bottom: 4rem;
+    }
+
+    /* Hero */
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.6fr);
+      gap: 2.5rem;
+      align-items: center;
+      margin-top: 1.5rem;
+    }
+
+    .hero-kicker {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.75rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 3vw + 1rem, 3.1rem);
+      line-height: 1.1;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-title span {
+      background: linear-gradient(90deg, #ffe6b3, var(--accent));
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+      color: var(--text-muted);
+      max-width: 34rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn {
+      border-radius: 999px;
+      padding: 0.7rem 1.4rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #ffd27b);
+      color: #1a1005;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.65);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.05);
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      background: rgba(255,255,255,0.02);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-main);
+    }
+
+    .btn-ghost:hover {
+      border-color: rgba(255,179,71,0.7);
+      background: rgba(255,179,71,0.08);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.75rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 8px rgba(255,179,71,0.8);
+    }
+
+    .hero-card {
+      border-radius: var(--radius-lg);
+      padding: 1.4rem 1.25rem;
+      background: radial-gradient(circle at top left, rgba(255,179,71,0.18), transparent 60%),
+                  linear-gradient(145deg, #090b12, #05060b);
+      border: 1px solid rgba(255,255,255,0.06);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero-card-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-pill-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.55rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-pill {
+      border-radius: 999px;
+      padding: 0.55rem 0.8rem;
+      background: rgba(0,0,0,0.45);
+      border: 1px solid rgba(255,255,255,0.05);
+      font-size: 0.8rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .hero-pill span {
+      font-weight: 500;
+    }
+
+    .hero-pill small {
+      color: var(--text-muted);
+      font-size: 0.7rem;
+    }
+
+    .hero-note {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      border-radius: 10px;
+      padding: 0.7rem 0.75rem;
+      background: rgba(0,0,0,0.5);
+      border: 1px dashed rgba(255,255,255,0.18);
+    }
+
+    /* Section headings */
+
+    .section-kicker {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.75rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      max-width: 38rem;
+      margin-bottom: 1.6rem;
+    }
+
+    /* Divisions */
+
+    .division-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      padding: 1.1rem 1rem 1.1rem;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.4);
+    }
+
+    .card-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.25rem 0.55rem;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 0.7rem;
+    }
+
+    .card ul {
+      list-style: none;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 0.7rem;
+    }
+
+    .card ul li {
+      margin-bottom: 0.3rem;
+      display: flex;
+      gap: 0.4rem;
+    }
+
+    .card ul li::before {
+      content: "•";
+      color: var(--accent);
+      margin-top: 0.08rem;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .card-footer a {
+      font-weight: 500;
+    }
+
+    /* Services */
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 1.25rem;
+    }
+
+    .service-item h3 {
+      font-size: 1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .service-item p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .service-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.4rem;
+    }
+
+    .tag {
+      font-size: 0.7rem;
+      border-radius: 999px;
+      padding: 0.15rem 0.6rem;
+      border: 1px solid rgba(255,255,255,0.12);
+      color: var(--text-muted);
+      background: rgba(0,0,0,0.4);
+    }
+
+    /* Who we serve */
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.4rem;
+    }
+
+    .pill-row .tag {
+      border-color: rgba(255,179,71,0.3);
+      background: rgba(255,179,71,0.05);
+    }
+
+    /* Testimonials (placeholder) */
+
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+      gap: 1.25rem;
+    }
+
+    .quote {
+      background: var(--card);
+      padding: 1rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      position: relative;
+    }
+
+    .quote::before {
+      content: "“";
+      position: absolute;
+      font-size: 2.8rem;
+      top: -0.8rem;
+      left: 0.3rem;
+      color: rgba(255,255,255,0.06);
+    }
+
+    .quote strong {
+      display: block;
+      margin-top: 0.7rem;
+      color: var(--text-main);
+      font-size: 0.8rem;
+    }
+
+    .quote span {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact */
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.3fr);
+      gap: 1.75rem;
+    }
+
+    form {
+      background: var(--card);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-soft);
+    }
+
+    label {
+      display: block;
+      font-size: 0.8rem;
+      margin-bottom: 0.25rem;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 0.55rem 0.65rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid #343744;
+      background: #070812;
+      color: var(--text-main);
+      font-size: 0.85rem;
+      margin-bottom: 0.75rem;
+      outline: none;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px rgba(255,179,71,0.35);
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .contact-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+    }
+
+    .contact-side {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .contact-side h3 {
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-main);
+    }
+
+    .contact-box {
+      background: rgba(0,0,0,0.45);
+      border-radius: var(--radius-md);
+      border: 1px dashed rgba(255,255,255,0.18);
+      padding: 0.9rem 0.85rem;
+      margin-top: 0.75rem;
+      font-size: 0.82rem;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding: 1.25rem 1.5rem 2rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    footer span {
+      opacity: 0.9;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0,1fr);
+      }
+      .division-grid,
+      .services-grid,
+      .testimonials,
+      .contact-layout {
+        grid-template-columns: minmax(0,1fr);
+      }
+      .nav-links {
+        display: none;
+      }
+      .nav {
+        justify-content: space-between;
+      }
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding-inline: 1.1rem;
+      }
+      .hero-card {
+        margin-top: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="nav-left">
+      <div class="logo-mark">D</div>
+      <div class="brand">
+        <div class="brand-title">Darkhorse Dynam!x</div>
+        <div class="brand-sub">Inspire · Design · Empower</div>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#divisions">Divisions</a>
+      <a href="#services">Services</a>
+      <a href="#who">Who We Serve</a>
+      <a href="#contact">Contact</a>
+      <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+        Book a Call
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div>
+      <div class="hero-kicker">Music • Design • Coaching</div>
+      <h1 class="hero-title">
+        Empowering <span>music educators, bands, and programs</span> to thrive.
+      </h1>
+      <p class="hero-subtitle">
+        Darkhorse Dynam!x Studios is the parent home of <strong>Eidolux Music</strong>, 
+        <strong>Darkhorse Design Lab</strong>, and <strong>The Empowered Educator</strong> —
+        a creative ecosystem for original music, drill design, consulting, and burnout coaching.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">Explore Services →</a>
+        <a href="#divisions" class="btn btn-ghost">Meet the Divisions</a>
+      </div>
+      <div class="hero-meta">
+        <span><span class="dot"></span> Built by a working music educator &amp; composer</span>
+        <span>Concert • Jazz • Marching • Theatre</span>
+        <span>Burnout-informed coaching for teachers</span>
+      </div>
+    </div>
+
+    <aside class="hero-card" aria-label="At-a-glance overview">
+      <div class="hero-card-title">What we bring to the podium</div>
+      <div class="hero-pill-grid">
+        <div class="hero-pill">
+          <span>Eidolux Music</span>
+          <small>Original scores &amp; musicals</small>
+        </div>
+        <div class="hero-pill">
+          <span>Design Lab</span>
+          <small>Drill &amp; show design</small>
+        </div>
+        <div class="hero-pill">
+          <span>Empowered Educator</span>
+          <small>Burnout coaching</small>
+        </div>
+        <div class="hero-pill">
+          <span>Consulting</span>
+          <small>Program &amp; culture</small>
+        </div>
+      </div>
+      <p class="hero-note">
+        You don’t just need another chart or drill set. You need a partner who understands the 
+        <em>reality</em> of music education — tight budgets, tired teachers, and kids who deserve 
+        something honest and powerful. That’s what we’re here for.
+      </p>
+    </aside>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="section-kicker">About the studio</div>
+    <h2 class="section-title">A creative home for tired but unstoppable music people.</h2>
+    <p class="section-subtitle">
+      Darkhorse Dynam!x Studios was founded by Dr. Richard Kane — a music educator, composer, drill 
+      writer, and recovering burnout survivor — with one goal: to give directors and students tools 
+      that are artistically rich, logistically realistic, and emotionally sustainable.
+    </p>
+  </section>
+
+  <!-- Divisions -->
+  <section id="divisions">
+    <div class="section-kicker">Brand family</div>
+    <h2 class="section-title">Three divisions, one mission: empowerment.</h2>
+    <p class="section-subtitle">
+      Each division serves a different slice of the performing arts world, but they’re all built on 
+      the same foundation — clarity, creativity, and care for the humans in the room.
+    </p>
+
+    <div class="division-grid">
+      <!-- Eidolux Music -->
+      <article class="card">
+        <div class="card-pill">Division I</div>
+        <h3>Eidolux Music</h3>
+        <p>
+          Original music and musicals that speak to real students, real communities, and real emotion —
+          without talking down to anyone.
+        </p>
+        <ul>
+          <li>Concert, jazz, and marching band originals</li>
+          <li>Licensing for school-friendly musicals</li>
+          <li>Custom commissions &amp; thematic suites</li>
+        </ul>
+        <div class="card-footer">
+          <span>Soundtrack the story your program is living.</span>
+          <a href="#services">View music services →</a>
+        </div>
+      </article>
+
+      <!-- Design Lab -->
+      <article class="card">
+        <div class="card-pill">Division II</div>
+        <h3>Darkhorse Design Lab</h3>
+        <p>
+          From first concept to final dot, we craft shows that students love to perform and audiences 
+          remember long after the closer.
+        </p>
+        <ul>
+          <li>Custom drill design (outdoor &amp; indoor)</li>
+          <li>Show concepting &amp; story arcs</li>
+          <li>Visual pacing &amp; effect consultation</li>
+        </ul>
+        <div class="card-footer">
+          <span>Design that serves <em>your</em> kids, not just the sheets.</span>
+          <a href="#services">Explore design options →</a>
+        </div>
+      </article>
+
+      <!-- Empowered Educator -->
+      <article class="card">
+        <div class="card-pill">Division III</div>
+        <h3>The Empowered Educator</h3>
+        <p>
+          Coaching and consulting for music teachers who are exhausted, discouraged, or ready to do this 
+          work differently — without losing themselves.
+        </p>
+        <ul>
+          <li>1:1 burnout-aware coaching</li>
+          <li>Workshops &amp; clinics for staff and boosters</li>
+          <li>Program culture &amp; retention consulting</li>
+        </ul>
+        <div class="card-footer">
+          <span>You’re not a machine. You’re the heart of the program.</span>
+          <a href="#contact">Talk about support →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="section-kicker">What we offer</div>
+    <h2 class="section-title">Services that meet you where you actually live.</h2>
+    <p class="section-subtitle">
+      Here’s how we can work together this season. Packages can be tailored to your budget, timeline, 
+      and sanity level.
+    </p>
+
+    <div class="services-grid">
+      <div class="service-item">
+        <h3>Original Music for Concert, Jazz, &amp; Marching Bands</h3>
+        <p>
+          Commission custom works or choose from the growing Eidolux Music catalog. Written with 
+          educational value, emotional punch, and practical rehearsal time in mind.
+        </p>
+        <div class="service-tags">
+          <span class="tag">Concert band</span>
+          <span class="tag">Jazz band</span>
+          <span class="tag">Marching band</span>
+          <span class="tag">Commissioned works</span>
+        </div>
+      </div>
+
+      <div class="service-item">
+        <h3>Drill Design &amp; Visual Coordination</h3>
+        <p>
+          Custom Pyware drill tailored to the real size, strengths, and limits of your marching ensemble — 
+          not a fantasy corps that doesn’t exist at your school.
+        </p>
+        <div class="service-tags">
+          <span class="tag">Custom drill</span>
+          <span class="tag">Indoor &amp; outdoor</span>
+          <span class="tag">Effect staging</span>
+          <span class="tag">Student-centered</span>
+        </div>
+      </div>
+
+      <div class="service-item">
+        <h3>Licensing for Original Musicals</h3>
+        <p>
+          Age-appropriate, emotionally rich musicals designed for schools and youth programs, with built-in 
+          flexibility for real-world casting, schedules, and tech resources.
+        </p>
+        <div class="service-tags">
+          <span class="tag">School theatre</span>
+          <span class="tag">Flexible casting</span>
+          <span class="tag">Study guides</span>
+        </div>
+      </div>
+
+      <div class="service-item">
+        <h3>Life Coaching for Burned-Out Music Teachers</h3>
+        <p>
+          Coaching that understands the unique chaos of concert seasons, marching seasons, festivals, and 
+          “one more email.” Build boundaries, rediscover joy, and design a sustainable career.
+        </p>
+        <div class="service-tags">
+          <span class="tag">Burnout recovery</span>
+          <span class="tag">Work–life boundaries</span>
+          <span class="tag">Values-based planning</span>
+        </div>
+      </div>
+
+      <div class="service-item">
+        <h3>Consulting for Programs &amp; Boosters</h3>
+        <p>
+          From recruitment and retention to show selection, culture, and long-term planning, we help you 
+          design a program that lasts longer than one superstar senior class.
+        </p>
+        <div class="service-tags">
+          <span class="tag">Program audits</span>
+          <span class="tag">Recruitment &amp; retention</span>
+          <span class="tag">Booster relations</span>
+        </div>
+      </div>
+
+      <div class="service-item">
+        <h3>Custom Arrangements &amp; Adaptations</h3>
+        <p>
+          Have a chart you love but it doesn’t quite fit your instrumentation or skill level? We reshape it 
+          to fit your ensemble, your story, and your adjudication sheets.
+        </p>
+        <div class="service-tags">
+          <span class="tag">Concert adaptations</span>
+          <span class="tag">Marching arrangements</span>
+          <span class="tag">Educational voicing</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who we serve -->
+  <section id="who">
+    <div class="section-kicker">Who we’re for</div>
+    <h2 class="section-title">If this sounds like you, you’re in the right place.</h2>
+    <p class="section-subtitle">
+      We work best with humans who care deeply about their kids and their craft, and who are ready to 
+      make smart, soulful changes.
+    </p>
+
+    <div class="card">
+      <ul>
+        <li>You’re a band or choir director juggling too many plates and too many emails.</li>
+        <li>You want shows and music that feel meaningful, not just “competitive.”</li>
+        <li>You’re feeling the early warning signs of burnout (or you’re already there).</li>
+        <li>You’re ready to invest in tools, systems, and support that make your job more humane.</li>
+      </ul>
+      <div class="pill-row">
+        <span class="tag">Middle &amp; high school directors</span>
+        <span class="tag">College &amp; community groups</span>
+        <span class="tag">Boosters &amp; arts admins</span>
+        <span class="tag">Burned-out music teachers</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials (placeholder for future) -->
+  <section id="voices">
+    <div class="section-kicker">Future client voices</div>
+    <h2 class="section-title">What people are saying (soon).</h2>
+    <p class="section-subtitle">
+      Once you’ve worked with a few directors or schools under this brand, you can swap these placeholders 
+      for real quotes.
+    </p>
+
+    <div class="testimonials">
+      <div class="quote">
+        “Darkhorse Dynam!x understood our program better than some people in our own district.”
+        <strong>Future Director Name</strong>
+        <span>High School Band Director</span>
+      </div>
+      <div class="quote">
+        “The kids felt seen, the staff felt supported, and I didn’t end the season on fumes for once.”
+        <strong>Future Client Name</strong>
+        <span>Music Educator</span>
+      </div>
+      <div class="quote">
+        “Our show finally matched who we are, not who we thought we were supposed to be.”
+        <strong>Future Partner Name</strong>
+        <span>Marching Program Coordinator</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="section-kicker">Start the conversation</div>
+    <h2 class="section-title">Let’s design something that actually fits your life.</h2>
+    <p class="section-subtitle">
+      Tell us a bit about your program, your current season, or your burnout level — and we’ll follow up 
+      with next steps, options, and honest expectations.
+    </p>
+
+    <div class="contact-layout">
+      <form>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@school.org">
+
+        <label for="role">Role</label>
+        <select id="role" name="role">
+          <option value="">Select your role</option>
+          <option>Band Director</option>
+          <option>Choir / General Music Teacher</option>
+          <option>Program Coordinator</option>
+          <option>Administrator / Booster</option>
+          <option>Burned-out human just trying to survive</option>
+        </select>
+
+        <label for="services">What are you interested in?</label>
+        <select id="services" name="services">
+          <option value="">Choose one (or start here)</option>
+          <option>Original music / commissions</option>
+          <option>Drill design / show design</option>
+          <option>Licensing an original musical</option>
+          <option>Burnout coaching / life coaching</option>
+          <option>Program consulting</option>
+          <option>Custom arrangements</option>
+        </select>
+
+        <label for="message">Tell me a bit about your situation.</label>
+        <textarea id="message" name="message" placeholder="Season details, deadlines, burnout level, hopes for your program..."></textarea>
+
+        <button type="submit" class="btn btn-primary">Submit (or screenshot &amp; email for now)</button>
+        <p class="contact-note">
+          This form is a visual placeholder. Your web developer can connect it to your email, CRM, or a 
+          simple form service when you're ready to launch.
+        </p>
+      </form>
+
+      <div class="contact-side">
+        <h3>Not sure what you need yet?</h3>
+        <p>
+          Start with a short clarity call. We’ll look at your current season, stress level, and goals, and 
+          decide together what makes sense: music, drill, consulting, coaching — or a mix.
+        </p>
+
+        <div class="contact-box">
+          <strong>Suggested next step:</strong><br>
+          • 30-minute “Season Snapshot” call<br>
+          • No pressure, no sales script<br>
+          • Just a real conversation with someone who knows what it’s like to live on a band schedule
+          <br><br>
+          Once you have a calendaring link (Calendly, etc.), you can drop it right here.
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>© <span id="year"></span> Darkhorse Dynam!x Studios, LLC. All rights reserved.</span>
+  <span>Eidolux Music · Darkhorse Design Lab · The Empowered Educator</span>
+</footer>
+
+<script>
+  // Set current year in footer
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
